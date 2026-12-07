@@ -3,6 +3,8 @@
 #include "Debug.h"
 
 #include "./AI/StateMachines/StateMachine.h"
+#include "./State.h"
+#include "./StateTransition.h"
 
 #include "./AI/Navigation/NavigationGrid.h"
 #include "./AI/Navigation/NavigationMesh.h"
@@ -38,7 +40,73 @@ void DisplayPathfinding() {
 }
 
 void TestStateMachine() {
+	//StateMachine* testMachine = new StateMachine();
+	//int data = 0;
+	//State* A = new State([&](float dt)->void 
+	//	{
+	//		std::cout << "I'm in state A!\n";
+	//		data++;
+	//	}
+	//);
+	//State* B = new State([&](float dt)->void 
+	//	{
+	//		std::cout << "I'm in state B!\n";
+	//		data--;
+	//	}
+	//);
 
+	//StateTransition* stateAB = new StateTransition(A, B, [&](void)->bool 
+	//	{
+	//		return data > 10;
+	//	}
+	//);
+	//StateTransition* stateBA = new StateTransition(B, A, [&](void)->bool
+	//	{
+	//		return data < 0;
+	//	}
+	//);
+
+	//testMachine->AddState(A);
+	//testMachine->AddState(B);
+	//testMachine->AddTransition(stateAB);
+	//testMachine->AddTransition(stateBA);
+
+	//for (int i = 0; i < 100; ++i) {
+	//	testMachine->Update(1.0f);
+	//}
+
+	//StateMachine testMachine;
+	//int data = 0;
+
+	//int stateA = testMachine.AddState(
+	//	[&](float dt, bool newState)->void {
+	//		std::cout << "I'm in state A !\n";
+	//		data++;
+	//	}
+	//);
+
+	//int stateB = testMachine.AddState(
+	//	[&](float dt, bool newState)->void {
+	//		std::cout << "I'm in state B !\n";
+	//		data--;
+	//	}
+	//);
+
+	//testMachine.AddTransition(stateA, stateB,
+	//	[&]()->bool {
+	//		return data > 10;
+	//	}
+	//);
+
+	//testMachine.AddTransition(stateB, stateA,
+	//	[&]()->bool {
+	//		return data < 0;
+	//	}
+	//);
+
+	//for (int i = 0; i < 100; ++i) {
+	//	testMachine.Update(1.0f);
+	//}
 }
 
 /*
