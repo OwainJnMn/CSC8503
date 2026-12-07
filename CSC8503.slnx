@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="CSC8503/CSC8503.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7926725d-4e90-306a-bb6f-54b8be28cec6" DefaultStartup="true">
+		<BuildDependency Project="CSC8503CoreClasses/CSC8503CoreClasses.vcxproj"/>
+		<BuildDependency Project="GLTFLoader/GLTFLoader.vcxproj"/>
+		<BuildDependency Project="NCLCoreClasses/NCLCoreClasses.vcxproj"/>
+		<BuildDependency Project="OpenGLRendering/OpenGLRendering.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="CSC8503CoreClasses/CSC8503CoreClasses.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="01f35efd-af78-3a2c-a528-c05db1c8ff1e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="GLTFLoader/GLTFLoader.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6071eb43-5f9f-340a-bfec-e7091fd30abd">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="NCLCoreClasses/NCLCoreClasses.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d0c63d08-e7ab-3cc0-bff1-42576e50425e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="OpenGLRendering/OpenGLRendering.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="36f050d4-7b96-3908-97c3-088416414b62">
+		<BuildDependency Project="NCLCoreClasses/NCLCoreClasses.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6e3d404e-1cfd-3578-8064-6a0dee23ebfa">
+			<BuildDependency Project="CSC8503/CSC8503.vcxproj"/>
+			<BuildDependency Project="CSC8503CoreClasses/CSC8503CoreClasses.vcxproj"/>
+			<BuildDependency Project="GLTFLoader/GLTFLoader.vcxproj"/>
+			<BuildDependency Project="NCLCoreClasses/NCLCoreClasses.vcxproj"/>
+			<BuildDependency Project="OpenGLRendering/OpenGLRendering.vcxproj"/>
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+		</Project>
+		<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d2c3b6af-2918-34af-ab88-23a95e7a11a9"/>
+	</Folder>
+</Solution>

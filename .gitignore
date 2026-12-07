@@ -9,3 +9,6 @@
 /.vs
 /Build
 /out/build/x64-Debug
+/CSC8503/CSC8503.dir/Debug
+/CMakeFiles
+/CSC8503/CMakeFiles

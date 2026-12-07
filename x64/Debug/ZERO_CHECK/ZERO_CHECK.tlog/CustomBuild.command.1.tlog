@@ -1,0 +1,10 @@
+^C:\USERS\C6054018\SOURCE\REPOS\CSC8503\CMAKEFILES\7FB8364FEED8750C05848C69754F5031\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/c6054018/source/repos/CSC8503 -BC:/Users/c6054018/source/repos/CSC8503 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/c6054018/source/repos/CSC8503/CSC8503.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

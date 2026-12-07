@@ -10,7 +10,7 @@
 
 namespace NCL {
 	namespace CSC8503 {
-		class TutorialGame		{
+		class TutorialGame {
 		public:
 			TutorialGame(GameWorld& gameWorld, GameTechRendererInterface& renderer, PhysicsSystem& physics, Controller& gameController);
 			~TutorialGame();
@@ -28,7 +28,7 @@ namespace NCL {
 			/*
 			These are some of the world/object creation functions I created when testing the functionality
 			in the module. Feel free to mess around with them to see different objects being created in different
-			test scenarios (constraints, collision types, and so on). 
+			test scenarios (constraints, collision types, and so on).
 			*/
 			void InitGameExamples();
 
@@ -51,14 +51,16 @@ namespace NCL {
 
 			GameObject* AddPlayerToWorld(const Vector3& position);
 			GameObject* AddPlayerVehicleToWorld(const Vector3& position);
-			
+
 			GameObject* AddEnemyToWorld(const Vector3& position);
 			GameObject* AddEnemyVehicleToWorld(const Vector3& position);
 
-			GameWorld&					world;
-			GameTechRendererInterface&	renderer;
-			PhysicsSystem&				physics;
-			Controller&					controller;
+			void BridgeConstraintTest();
+
+			GameWorld& world;
+			GameTechRendererInterface& renderer;
+			PhysicsSystem& physics;
+			Controller& controller;
 
 			bool useGravity;
 			bool inSelectionMode;
@@ -67,19 +69,19 @@ namespace NCL {
 
 			GameObject* selectionObject = nullptr;
 
-			Rendering::Mesh* capsuleMesh	= nullptr;
-			Rendering::Mesh* cubeMesh		= nullptr;
-			Rendering::Mesh* sphereMesh		= nullptr;
+			Rendering::Mesh* capsuleMesh = nullptr;
+			Rendering::Mesh* cubeMesh = nullptr;
+			Rendering::Mesh* sphereMesh = nullptr;
 
-			Rendering::Texture* defaultTex	= nullptr;
-			Rendering::Texture* checkerTex	= nullptr;
-			Rendering::Texture* glassTex	= nullptr;
+			Rendering::Texture* defaultTex = nullptr;
+			Rendering::Texture* checkerTex = nullptr;
+			Rendering::Texture* glassTex = nullptr;
 
 			//Coursework Meshes
 			Rendering::GLTFScene playerChar;
 			Rendering::GLTFScene playerVehicle;
 
-			Rendering::Mesh* enemyMesh		= nullptr;
+			Rendering::Mesh* enemyMesh = nullptr;
 			Rendering::GLTFScene enemyVehicle;
 
 
@@ -92,8 +94,8 @@ namespace NCL {
 			MeshAnimation* enemyAnim = nullptr;
 
 			//Coursework Additional functionality	
-			GameObject* lockedObject	= nullptr;
-			Vector3 lockedOffset		= Vector3(0, 14, 20);
+			GameObject* lockedObject = nullptr;
+			Vector3 lockedOffset = Vector3(0, 14, 20);
 			void LockCameraToObject(GameObject* o) {
 				lockedObject = o;
 			}
